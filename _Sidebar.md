@@ -1,3 +1,3 @@
-[[Home]]
-[[Try it out!]]
-[[Troubleshooting]]
+* [[Home]]
+* [[Try it out!]]
+* [[Troubleshooting]]
