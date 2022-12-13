@@ -1,5 +1,5 @@
 ## [[Home]]
-* [Introduction](https://github.com/NsfwSpy/NsfwSpy.NET/wiki/Try-it-out%21#alternatives)
+* [Introduction](https://github.com/NsfwSpy/NsfwSpy.NET/wiki#introduction)
 * [How does it work?](https://github.com/NsfwSpy/NsfwSpy.NET/wiki#how-does-it-work)
 
 ## [[Try it out!]]
