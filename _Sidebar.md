@@ -7,3 +7,4 @@
 * [Alternatives](https://github.com/NsfwSpy/NsfwSpy.NET/wiki/Try-it-out%21#alternatives)
 
 ## [[Troubleshooting]]
+* [CPU support](https://github.com/NsfwSpy/NsfwSpy.NET/wiki/Troubleshooting#cpu-support)
